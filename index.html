@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+    <title>Miel Bakery — Главная</title>
+    <meta content="Miel Bakery: свежая выпечка, авторский кофе и уютные десерты каждый день." name="description" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="css/style.min.css" rel="stylesheet" />
+    <script defer="True" src="js/script.js"></script>
+    <meta content="website" property="og:type" />
+    <meta content="Miel Bakery" property="og:title" />
+    <meta content="Свежая выпечка, авторский кофе и уютные десерты каждый день." property="og:description" />
+    <meta content="https://YOUR-USERNAME.github.io/YOUR-REPOSITORY/img/og-image.webp" property="og:image" />
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img alt="Miel Bakery" height="58" src="img/logo.svg" width="160" /></a>
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню" class="burger"
+                type="button">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="site-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a aria-current="page" class="active" href="index.html">Главная</a></li>
+                    <li><a href="services.html">Меню</a></li>
+                    <li><a href="prices.html">Цены</a></li>
+                    <li><a href="promo.html">Акции</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+                <a class="btn" href="contacts.html">Забронировать</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <p class="eyebrow">НЕБОЛЬШАЯ ПЕКАРНЯ С БОЛЬШИМ СЕРДЦЕМ</p>
+                    <h1 class="hero-title">Тепло, которое<br />можно попробовать</h1>
+                    <p>Свежая выпечка, ароматный кофе и десерты, приготовленные с заботой каждый день.</p>
+                    <a class="btn" href="services.html">Посмотреть меню</a>
+                    <a class="text-link" href="prices.html">Посмотреть цены →</a>
+                    <button class="btn btn-outline" id="openHours" type="button">Часы работы</button>
+                </div>
+                <div class="hero-visual">
+                    <picture class="hero-picture">
+                        <source media="(min-width: 768px)" sizes="(max-width: 767px) 90vw, 520px"
+                            srcset="img\croissant-berries.webp 480w, img\croissant-berries.webp 1000w" type="image/webp" /><img
+                            alt="Кофе с латте-артом Miel Bakery" fetchpriority="high" height="667"
+                            sizes="(max-width: 767px) 90vw, 520px" src="img\croissant-berries.webp"
+                            srcset="img\croissant-berries.webp 480w, img\croissant-berries.webp 1000w" width="1000" />
+                    </picture>
+                    <span class="hero-note">freshly baked<br />with love</span>
+                </div>
+            </div>
+        </section><svg aria-hidden="true" class="wave" preserveaspectratio="none" viewbox="0 0 1440 80">
+            <path d="M0 0H1440V40C1080 80 360 0 0 40Z"></path>
+        </svg>
+        <section class="section about-section">
+            <div class="container about-inner">
+                <div>
+                    <p class="eyebrow">НАША ИСТОРИЯ</p>
+                    <h2>О нас</h2>
+                    <p>Miel Bakery — уютное место, где каждый день начинается с запаха свежей выпечки и хорошего кофе.
+                    </p>
+                    <p>Мы любим качественные ингредиенты, тёплую атмосферу и десерты, к которым хочется возвращаться.
+                    </p>
+                    <a class="text-link" href="services.html">Познакомиться с меню →</a>
+                </div>
+                <div class="about-picture">
+                    <img alt="кофе" height="1226" loading="lazy"
+                        sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px" src="img/cappuccino.webp"
+                        srcset="img/cappuccino-480.webp 480w, img/cappuccino.webp 1000w" width="1283" />
+                </div>
+            </div>
+        </section>
+        <section class="section features-section">
+            <div class="container">
+                <p class="eyebrow">ПОПУЛЯРНОЕ</p>
+                <h2>Наши хиты</h2>
+                <div class="features-list">
+                    <article class="card"><svg aria-hidden="true" class="icon icon--big" focusable="false">
+                            <use href="img/sprite.svg#icon-cup"></use>
+                        </svg>
+                        <button class="card__media product-open" data-product-img="img/latte.webp"
+                            data-product-text="Мягкий вкус кофе и молочная пенка." data-product-title="Латте"
+                            type="button"><img alt="Латте" height="1000" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px" src="img/latte.webp"
+                                srcset="img/latte-480.webp 480w, img/latte.webp 1000w" width="667" /></button>
+                        <div class="card-body">
+                            <h3>Латте</h3>
+                            <p>Мягкий вкус кофе и молочная пенка.</p>
+                            <strong>1 300 ₸</strong>
+                        </div>
+                    </article>
+                    <article class="card"><svg aria-hidden="true" class="icon icon--big" focusable="false">
+                            <use href="img/sprite.svg#icon-cake"></use>
+                        </svg>
+                        <button class="card__media product-open" data-product-img="img/croissant-plate.webp"
+                            data-product-text="Свежая выпечка с ягодами и нежным кремом." data-product-title="Круассан"
+                            type="button"><img alt="Круассан" height="667" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/croissant-plate.webp"
+                                srcset="img/croissant-plate-480.webp 480w, img/croissant-plate.webp 1000w"
+                                width="1000" /></button>
+                        <div class="card-body">
+                            <h3>Круассан</h3>
+                            <p>Свежая выпечка с ягодами и нежным кремом.</p>
+                            <strong>1 800 ₸</strong>
+                        </div>
+                    </article>
+                    <article class="card"><svg aria-hidden="true" class="icon icon--big" focusable="false">
+                            <use href="img/sprite.svg#icon-wifi"></use>
+                        </svg>
+                        <button class="card__media product-open" data-product-img="img/cinnamon-roll.webp"
+                            data-product-text="Мягкая булочка с корицей." data-product-title="Синнабон"
+                            type="button"><img alt="Синнабон" height="933" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/cinnamon-roll.webp"
+                                srcset="img/cinnamon-roll-480.webp 480w, img/cinnamon-roll.webp 1000w"
+                                width="1400" /></button>
+                        <div class="card-body">
+                            <h3>Синнабон</h3>
+                            <p>Мягкая булочка с корицей.</p>
+                            <strong>1 200 ₸</strong>
+                        </div>
+                    </article>
+                </div>
+                <a class="btn section-button" href="services.html">Все позиции меню</a>
+            </div>
+        </section>
+        <section class="promo">
+            <div class="container promo-inner">
+                <div>
+                    <p class="eyebrow">СПЕЦИАЛЬНЫЕ ПРЕДЛОЖЕНИЯ</p>
+                    <h2>В Miel Bakery есть кое-что интересное!</h2>
+                    <p>Скидки, приятные бонусы и вкусные предложения уже ждут тебя.</p>
+                </div>
+                <a class="btn btn-light" href="promo.html">Смотреть акции</a>
+            </div>
+        </section>
+        <section class="section gallery-section">
+            <div class="container">
+                <p class="eyebrow">МАЛЕНЬКИЕ МОМЕНТЫ</p>
+                <h2>Атмосфера Miel</h2>
+                <div class="gallery-grid">
+                    <figure><img alt="Фирменные стаканы Miel Bakery"
+                            sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px" src="img/coffee-cups.webp"
+                            srcset="img/coffee-cups-480.webp 480w, img/coffee-cups.webp 1000w" />
+                        <figcaption>Кофе с собой</figcaption>
+                    </figure>
+                    <figure><img alt="Круассан с кремом и ягодами"
+                            sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                            src="img/croissant-plate.webp"
+                            srcset="img/croissant-plate-480.webp 480w, img/croissant-plate.webp 1000w" />
+                        <figcaption>Свежая выпечка</figcaption>
+                    </figure>
+                    <figure><img alt="Ягодный десерт с мятой"
+                            sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                            src="img/berry-dessert.webp"
+                            srcset="img/berry-dessert-480.webp 480w, img/berry-dessert.webp 1000w" />
+                        <figcaption>Десерты дня</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+        <section class="section video-block">
+            <div class="container">
+                <p class="eyebrow">ЗА КУЛИСАМИ</p>
+                <h2>Атмосфера нашей пекарни</h2><video class="video" controls="" data-responsive-source="true"
+                    height="720" playsinline="" poster="img\Элегантная эмблема пекарни Miel.png" preload="none" width="1280">
+                    <source data-mobile-src="video\istockphoto-934141810-640_adpp_is.mp4" src="video\istockphoto-934141810-640_adpp_is.mp4"
+                        type="video/mp4" />
+                    <track default="" kind="captions" label="Русский" src="video/miel-atmosphere.vtt" srclang="ru" />Ваш
+                    браузер не поддерживает видео.
+                </video>
+                <p class="media-note">Короткое видео собрано из фотографий Miel Bakery. Субтитры доступны в настройках
+                    плеера.</p>
+                <figure class="audio-card">
+                    <figcaption>Звуковая пауза Miel Bakery</figcaption>
+                    <p>Небольшая оригинальная звуковая заставка для атмосферы.</p><audio controls="" preload="none"
+                        src="audio/morning-atmosphere.mp3">Ваш браузер не поддерживает аудио.</audio>
+                </figure>
+            </div>
+        </section>
+        <section class="section faq-section">
+            <div class="container">
+                <p class="eyebrow">ЕСТЬ ВОПРОСЫ?</p>
+                <h2>Часто спрашивают</h2>
+                <div class="faq-list">
+                    <details name="miel-faq">
+                        <summary>Можно ли заказать выпечку заранее?</summary>
+                        <p>Да, оставьте заявку на странице контактов, и мы уточним детали заказа.</p>
+                    </details>
+                    <details name="miel-faq">
+                        <summary>Есть ли напитки без кофеина?</summary>
+                        <p>В меню есть чай и другие напитки без кофе. Актуальный выбор можно уточнить у бариста.</p>
+                    </details>
+                    <details name="miel-faq">
+                        <summary>Можно ли забронировать столик?</summary>
+                        <p>Да, заполните форму бронирования на странице «Контакты».</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+        <section class="reviews">
+            <div class="container">
+                <div class="reviews-head">
+                    <h2 class="section-title">Отзывы наших гостей</h2>
+                    <div class="reviews-controls">
+                        <button aria-label="Предыдущий отзыв" class="slider-btn" data-dir="-1" type="button"></button>
+                        <button aria-label="Следующий отзыв" class="slider-btn" data-dir="1" type="button"></button>
+                    </div>
+                </div>
+                <div aria-label="Отзывы гостей" class="reviews-track" tabindex="0">
+                    <blockquote class="review">
+                        <p>
+                            Заходили за кофе, а в итоге попробовали почти все десерты. Особенно понравились ягодные
+                            маффины!
+                        </p>
+                        <footer>- Mарина, гостья</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>
+                            Красивое место с приятной атмосферой.
+                        </p>
+                        <footer>- Данияр, гость</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>
+                            Очень уютная пекарня! Круассаны нежнфе, свежие, а аромат выпечки чувствуется еще с порога!
+                        </p>
+                        <footer>-Алина, постоянная гостья</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>
+                            Заказывали десерты к семейному празднику, Все было невероятно оформлена, доставка быстрая.
+                            Все вкусно и красиво.
+                        </p>
+                        <footer>-Тимур, заказчик</footer>
+                    </blockquote>
+                    <blockquote class="review">
+                        <p>
+                            круто
+                        </p>
+                        <footer>-Олег, заказчик</footer>
+                    </blockquote>
+                </div>
+                <div class="reviews-dots"></div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner"><a aria-label="Miel Bakery, главная" class="logo" href="index.html"><img
+                    alt="Miel Bakery" height="58" src="img/logo.svg" width="160" /></a>
+            <div class="footer-info"><strong>Будем рады видеть вас!</strong>
+                <p>Свежая выпечка и кофе каждый день.</p><a class="footer-contact-link" href="contacts.html"><svg
+                        aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-pin"></use>
+                    </svg> Контакты и бронирование</a>
+            </div>
+            <nav aria-label="Навигация в подвале" class="footer-links"><a href="index.html">Главная</a><a
+                    href="services.html">Меню</a><a href="prices.html">Цены</a><a href="promo.html">Акции</a><a
+                    href="contacts.html">Контакты</a></nav>
+            <p class="footer-copy">© 2026 Miel Bakery</p>
+        </div>
+    </footer>
+    <dialog aria-labelledby="modalTitle" class="product-modal" id="productModal"><button aria-label="Закрыть окно"
+            class="product-modal__close" type="button">×</button><img alt="" class="product-modal__image"
+            id="modalImage" src="" />
+        <div class="product-modal__content">
+            <h2 id="modalTitle"></h2>
+            <p id="modalText"></p><a class="btn" href="contacts.html#booking" id="modalOrder">Забронировать</a>
+        </div>
+    </dialog>
+    <dialog aria-labelledby="hoursTitle" class="product-modal hours-modal" id="hoursModal"><button
+            aria-label="Закрыть окно" class="product-modal__close" type="button">×</button>
+        <div class="product-modal__content">
+            <h2 id="hoursTitle">Часы работы</h2>
+            <p>Ежедневно с 09:00 до 21:00.</p>
+            <p>Праздничные дни и специальные часы уточняйте на странице контактов.</p>
+        </div>
+    </dialog>
+</body>
+
+</html>

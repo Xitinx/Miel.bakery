@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport" />
+    <title>Miel Bakery — Меню</title>
+    <meta content="Меню Miel Bakery: кофе, чай, лимонады, десерты и свежая выпечка." name="description" />
+    <link href="img/favicon.svg" rel="icon" type="image/svg+xml" />
+    <link href="css/style.min.css" rel="stylesheet" />
+    <script defer="True" src="js/script.js"></script>
+</head>
+
+<body>
+    <header class="header">
+        <div class="header-inner">
+            <a class="logo" href="index.html"><img alt="Miel Bakery" height="58" src="img/logo.svg" width="160" /></a>
+            <button aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню" class="burger"
+                type="button">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="site-nav" id="main-nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a aria-current="page" class="active" href="services.html">Меню</a></li>
+                    <li><a href="prices.html">Цены</a></li>
+                    <li><a href="promo.html">Акции</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+                <a class="btn" href="contacts.html">Забронировать</a>
+            </nav>
+        </div>
+    </header>
+    <main class="page">
+        <div class="container">
+            <p class="eyebrow">ЧТО-НИБУДЬ ВКУСНОЕ</p>
+            <h1 class="page-title">Наше меню</h1>
+            <p class="page-description">
+                Выбирай любимый напиток, десерт или свежую выпечку.
+            </p>
+            <nav class="chips">
+                <a class="chip" href="#coffee"><svg aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-cup"></use>
+                    </svg>Кофе</a>
+                <a class="chip" href="#drinks"><svg aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-cup"></use>
+                    </svg>Напитки</a>
+                <a class="chip" href="#desserts"><svg aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-cake"></use>
+                    </svg>Десерты</a>
+                <a class="chip" href="#bakery"><svg aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-cup"></use>
+                    </svg>Выпечка</a>
+            </nav>
+            <!-- Кофе -->
+            <section id="coffee">
+                <h2 class="menu-section">Кофе</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button aria-label="Посмотреть Капучино" class="product__media product-open"
+                            data-product-img="img/cappuccino.webp"
+                            data-product-text="Эспрессо, молоко и нежная молочная пенка." data-product-title="Капучино"
+                            type="button">
+                            <img alt="Капучино" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/cappuccino.webp"
+                                srcset="img/cappuccino-480.webp 480w, img/cappuccino.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Капучино</h3>
+                            <p>Эспрессо, молоко и нежная пенка.</p>
+                            <div class="product-footer">
+                                <strong>1 200 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Латте" class="product__media product-open"
+                            data-product-img="img/latte.webp"
+                            data-product-text="Мягкий кофейный вкус с молоком и воздушной пенкой."
+                            data-product-title="Латте" type="button">
+                            <img alt="Латте" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px" src="img/latte.webp"
+                                srcset="img/latte-480.webp 480w, img/latte.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Латте</h3>
+                            <p>Мягкий кофейный вкус с молоком.</p>
+                            <div class="product-footer">
+                                <strong>1 300 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Американо" class="product__media product-open"
+                            data-product-img="img/americano.webp"
+                            data-product-text="Классический чёрный кофе с насыщенным ароматом."
+                            data-product-title="Американо" type="button">
+                            <img alt="Американо" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/americano.webp"
+                                srcset="img/americano-480.webp 480w, img/americano.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Американо</h3>
+                            <p>Классический чёрный кофе.</p>
+                            <div class="product-footer">
+                                <strong>900 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Напитки -->
+            <section id="drinks">
+                <h2 class="menu-section">Напитки</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button aria-label="Посмотреть Матча латте" class="product__media product-open"
+                            data-product-img="img/matcha.webp"
+                            data-product-text="Нежный молочный напиток с японским чаем матча."
+                            data-product-title="Матча латте" type="button">
+                            <img alt="Матча латте" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px" src="img/matcha.webp"
+                                srcset="img/matcha-480.webp 480w, img/matcha.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Матча латте</h3>
+                            <p>Молочный напиток с матча.</p>
+                            <div class="product-footer">
+                                <strong>1 400 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Лимонад" class="product__media product-open"
+                            data-product-img="img/berry-lemonade.webp"
+                            data-product-text="Освежающий напиток с цитрусовым вкусом." data-product-title="Лимонад"
+                            type="button">
+                            <img alt="Лимонад" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/berry-lemonade.webp"
+                                srcset="img/berry-lemonade-480.webp 480w, img/berry-lemonade.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Лимонад</h3>
+                            <p>Освежающий напиток с цитрусами.</p>
+                            <div class="product-footer">
+                                <strong>1 000 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Чай" class="product__media product-open"
+                            data-product-img="img/lemon-tea.webp"
+                            data-product-text="Ароматный горячий чай для уютного перерыва." data-product-title="Чай"
+                            type="button">
+                            <img alt="Чай" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/lemon-tea.webp"
+                                srcset="img/lemon-tea-480.webp 480w, img/lemon-tea.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Чай</h3>
+                            <p>Ароматный горячий чай.</p>
+                            <div class="product-footer">
+                                <strong>800 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Десерты -->
+           
+                    <article class="product">
+                        <button aria-label="Посмотреть Ягодный тарт" class="product__media product-open"
+                            data-product-img="img/berry-dessert.webp"
+                            data-product-text="Песочная основа, нежный крем и сочные ягоды."
+                            data-product-title="Ягодный тарт" type="button">
+                            <img alt="Ягодный тарт" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/berry-dessert.webp"
+                                srcset="img/berry-dessert-480.webp 480w, img/berry-dessert.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Ягодный тарт</h3>
+                            <p>Песочная основа и ягоды.</p>
+                            <div class="product-footer">
+                                <strong>1 600 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+            <!-- Выпечка -->
+            <section id="bakery">
+                <h2 class="menu-section">Выпечка</h2>
+                <div class="menu-grid">
+                    <article class="product">
+                        <button aria-label="Посмотреть Круассан" class="product__media product-open"
+                            data-product-img="img/croissant-plate.webp"
+                            data-product-text="Классическая слоёная выпечка с хрустящей корочкой."
+                            data-product-title="Круассан" type="button">
+                            <img alt="Круассан" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/croissant-plate.webp"
+                                srcset="img/croissant-plate-480.webp 480w, img/croissant-plate.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Круассан</h3>
+                            <p>Классическая слоёная выпечка.</p>
+                            <div class="product-footer">
+                                <strong>1 200 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Шоколадный круассан" class="product__media product-open"
+                            data-product-img="img/croissant-berries.webp"
+                            data-product-text="Слоёное тесто с нежной шоколадной начинкой."
+                            data-product-title="Шоколадный круассан" type="button">
+                            <img alt="Шоколадный круассан" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/croissant-berries.webp"
+                                srcset="img/croissant-berries-480.webp 480w, img/croissant-berries.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Шоколадный круассан</h3>
+                            <p>Слоёное тесто с шоколадной начинкой.</p>
+                            <div class="product-footer">
+                                <strong>1 400 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product">
+                        <button aria-label="Посмотреть Ягодную булочку" class="product__media product-open"
+                            data-product-img="img/berry-muffins.webp"
+                            data-product-text="Мягкая ароматная выпечка с ягодной начинкой."
+                            data-product-title="Ягодная булочка" type="button">
+                            <img alt="Ягодная булочка" class="product-img" loading="lazy"
+                                sizes="(max-width: 600px) 90vw, (max-width: 1024px) 45vw, 600px"
+                                src="img/berry-muffins.webp"
+                                srcset="img/berry-muffins-480.webp 480w, img/berry-muffins.webp 1000w" />
+                        </button>
+                        <div class="product-body">
+                            <h3>Ягодная булочка</h3>
+                            <p>Мягкая выпечка с ягодной начинкой.</p>
+                            <div class="product-footer">
+                                <strong>1 300 ₸</strong>
+                                <a class="btn btn-small" href="index.html#contacts">Заказать</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+    <a class="mobile-cta" href="index.html#contacts">Заказать</a>
+    <footer class="footer" id="contacts">
+        <div class="container footer-inner"><a aria-label="Miel Bakery, главная" class="logo" href="index.html"><img
+                    alt="Miel Bakery" height="58" src="img/logo.svg" width="160" /></a>
+            <div class="footer-info"><strong>Будем рады видеть вас!</strong>
+                <p>Свежая выпечка и кофе каждый день.</p><a class="footer-contact-link" href="contacts.html"><svg
+                        aria-hidden="true" class="icon" focusable="false">
+                        <use href="img/sprite.svg#icon-pin"></use>
+                    </svg> Контакты и бронирование</a>
+            </div>
+            <nav aria-label="Навигация в подвале" class="footer-links"><a href="index.html">Главная</a><a
+                    href="services.html">Меню</a><a href="prices.html">Цены</a><a href="promo.html">Акции</a><a
+                    href="contacts.html">Контакты</a></nav>
+            <p class="footer-copy">© 2026 Miel Bakery</p>
+        </div>
+    </footer>
+    <!-- Окно просмотра товара -->
+    <dialog class="product-modal" id="productModal">
+        <button aria-label="Закрыть окно" class="product-modal__close" type="button">×</button>
+        <img alt="Фото Miel Bakery" class="product-modal__image" id="modalImage" loading="lazy" src="" />
+        <div class="product-modal__content">
+            <h2 id="modalTitle"></h2>
+            <p id="modalText"></p>
+            <a class="btn" href="contacts.html#booking" id="modalOrder">Заказать</a>
+        </div>
+    </dialog>
+</body>
+
+</html>

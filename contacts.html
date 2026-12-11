@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0, viewport-fit=cover" name="viewport"/>
+<title>Miel Bakery — Контакты</title>
+<meta content="Контакты Miel Bakery, часы работы и форма бронирования столика." name="description"/>
+<link href="img/favicon.svg" rel="icon" type="image/svg+xml"/><link href="css/style.min.css" rel="stylesheet"/><script defer="True" src="js/script.js"></script></head>
+<body>
+<header class="header">
+<div class="header-inner">
+<a class="logo" href="index.html"><img alt="Miel Bakery" height="58" src="img/logo.svg" width="160"/></a>
+<button aria-controls="main-nav" aria-expanded="false" aria-label="Открыть меню" class="burger" type="button">
+<span></span>
+<span></span>
+<span></span>
+</button>
+<nav class="site-nav" id="main-nav"><ul class="nav-list">
+<li><a href="index.html">Главная</a></li>
+<li><a href="services.html">Меню</a></li>
+<li><a href="prices.html">Цены</a></li>
+<li><a href="promo.html">Акции</a></li>
+<li><a aria-current="page" class="active" href="contacts.html">Контакты</a></li>
+</ul>
+<a class="btn" href="contacts.html">Забронировать</a></nav>
+</div>
+</header>
+<main class="contacts-page">
+<section class="contacts-hero">
+<div class="container">
+<p class="eyebrow">МЫ ВСЕГДА РАДЫ ГОСТЯМ!</p>
+<h1>Будем рады<br/>вас видеть</h1>
+<p class="contacts-hero-text">
+                    Заглядывайте на чашечку ароматного кофе,
+                    свежую выпечку и немного приятного отдыха
+                </p>
+<a class="btn" href="#contacts-info">Как нас найти</a>
+</div>
+</section>
+<section class="section contacts-info-section" id="contacts-info">
+<div class="container">
+<p class="eyebrow">БУДЕМ НА СВЯЗИ</p>
+<h2>Наши контакты</h2>
+<div class="contacts-cards">
+<article class="contact-card">
+<div class="contact-icon">⌖</div>
+<h3>Наш адрес</h3>
+<p>Укажите адрес вашей пекарни</p>
+<span>Ждём вас в гости</span>
+</article>
+<article class="contact-card">
+<div class="contact-icon">☎</div>
+<h3>Телефон</h3>
+<p>+7 (___) ___-__-__</p>
+<span>Для вопросов и бронирования</span>
+</article>
+<article class="contact-card">
+<div class="contact-icon">◷</div>
+<h3>Время работы</h3>
+<p>Ежедневно</p>
+<span>09:00 – 21:00</span>
+</article>
+<article class="contact-card">
+<div class="contact-icon">✉</div>
+<h3>Социальные сети</h3>
+<p>@miel.bakery</p>
+<span>Следите за нашими новостями</span>
+</article>
+</div>
+</div>
+</section>
+<section class="section booking-section" id="booking">
+<div class="container booking-inner">
+<div class="booking-text">
+<p class="eyebrow">ВАШ УЮТНЫЙ УГОЛОК</p>
+<h2>Забронируйте<br/>столик</h2>
+<p>
+                        Планируете встречу с друзьями или небольшой
+                        семейный завтрак? Оставьте заявку, и мы
+                        подготовим для вас уютное место.
+                    </p>
+<div class="booking-note">
+<span>✦</span>
+<p>Хороший кофе и свежая выпечка уже ждут вас!</p>
+</div>
+</div>
+<form class="contact-form" id="bookingForm" novalidate="novalidate">
+<h3>Форма бронирования</h3>
+<div class="form-group">
+<label for="booking-name">Ваше имя</label>
+<input id="booking-name" name="name" placeholder="Введите ваше имя" required="" type="text"/>
+</div>
+<div class="form-group">
+<label for="booking-phone">Номер телефона</label>
+<input id="booking-phone" name="phone" placeholder="+7 (___) ___-__-__" required="" type="tel"/>
+</div>
+<div class="form-row">
+<div class="form-group">
+<label for="booking-date">Дата</label>
+<input id="booking-date" name="date" required="" type="date"/>
+</div>
+<div class="form-group">
+<label for="booking-time">Время</label>
+<input id="booking-time" name="time" required="" type="time"/>
+</div>
+</div>
+<div class="form-group">
+<label for="booking-guests">Количество гостей</label>
+<select id="booking-guests" name="guests" required="">
+<option value="">Выберите количество</option>
+<option value="1">1 человек</option>
+<option value="2">2 человека</option>
+<option value="3">3 человека</option>
+<option value="4">4 человека</option>
+<option value="5">5 человек</option>
+<option value="6">6 и более</option>
+</select>
+</div>
+<div class="form-group">
+<label for="booking-message">Пожелания</label>
+<textarea id="booking-message" name="message" placeholder="Например, столик у окна" rows="3"></textarea>
+</div>
+<button class="btn form-submit" type="submit">
+                        Отправить заявку
+                    </button>
+<p class="form-hint">Демо-форма: данные проверяются в браузере, но не отправляются на сервер.</p>
+<p aria-live="polite" class="form-status" id="formStatus" role="status"></p></form>
+</div>
+</section>
+<section class="section map-section">
+<div class="container">
+<p class="eyebrow">ЖДЁМ ВАС В ГОСТИ</p>
+<h2>Как нас найти</h2>
+<div class="map-embed-wrap"><iframe class="map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Miel+Bakery&output=embed" title="Поиск Miel Bakery на карте"></iframe><a class="btn map__link" href="https://www.google.com/maps/search/?api=1&query=Miel+Bakery" rel="noopener noreferrer" target="_blank">Открыть карту</a><p class="media-note">Пока указан поиск по названию. После выбора реального адреса замените его на точную точку пекарни.</p></div>
+</div>
+</section>
+</main>
+<footer class="footer" id="contacts"><div class="container footer-inner"><a aria-label="Miel Bakery, главная" class="logo" href="index.html"><img alt="Miel Bakery" height="58" src="img/logo.svg" width="160"/></a><div class="footer-info"><strong>Будем рады видеть вас!</strong><p>Свежая выпечка и кофе каждый день.</p><a class="footer-contact-link" href="contacts.html"><svg aria-hidden="true" class="icon" focusable="false"><use href="img/sprite.svg#icon-pin"></use></svg> Контакты и бронирование</a></div><nav aria-label="Навигация в подвале" class="footer-links"><a href="index.html">Главная</a><a href="services.html">Меню</a><a href="prices.html">Цены</a><a href="promo.html">Акции</a><a href="contacts.html">Контакты</a></nav><p class="footer-copy">© 2026 Miel Bakery</p></div></footer>
+</body>
+</html>
